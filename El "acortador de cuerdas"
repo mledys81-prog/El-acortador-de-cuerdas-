@@ -1,0 +1,6 @@
+texto = input("Cual es tu nombre completo")
+if len(texto) > 10:    
+    resultado = texto[:10] + "..."
+else:
+    resultado = texto
+print("Resultado:", resultado)
